@@ -1,0 +1,6 @@
+Criteria,Pandas,DuckDB,Polars
+Query Language,Python,SQL,Python expressions
+SQL Support,No native SQL,Yes,No native SQL interface
+Large File Analytics,Good,Excellent,Excellent
+Memory Efficiency,Generally memory-based,Optimized analytical execution,Efficient execution
+Best Use Case,Data cleaning and EDA,SQL-based analytics,Fast DataFrame processing
