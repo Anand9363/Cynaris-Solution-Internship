@@ -1,0 +1,6 @@
+Criteria,Pandas,DuckDB,Polars
+Data Loading,CSV / Excel,CSV / Parquet / SQL,CSV / Parquet
+Query Language,Python API,SQL,Python API / Expressions
+Performance,Good,Excellent for OLAP,High Performance
+Memory Usage,Can be memory intensive,Efficient for analytical queries,Memory efficient
+Best Use Case,General Data Analysis,Analytical SQL,Large DataFrame Operations
