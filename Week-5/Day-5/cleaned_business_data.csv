@@ -1,0 +1,111 @@
+record_id,po_number,route_id,supplier_id,product_category,order_date,committed_delivery_date,actual_delivery_date,quantity_ordered,quantity_delivered,unit_price,is_on_time,is_in_full,otif,defect_rate,lead_time_days,variance_days,order_value,quantity_difference,month,route_name,source_city,destination_city,distance_km,standard_transit_days,carrier_type
+1,PO-2025-0001,R001,S001,Electronics,2025-04-01,2025-04-03,2025-04-03,100,100,2500,1,1,1,0.0,2,0,250000,0,April,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+2,PO-2025-0002,R002,S002,Apparel,2025-04-02,2025-04-03,2025-04-04,200,195,450,0,0,0,2.5,2,1,90000,5,April,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+3,PO-2025-0003,R003,S003,Home & Kitchen,2025-04-03,2025-04-06,2025-04-07,50,50,1200,0,1,0,0.0,4,1,60000,0,April,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+4,PO-2025-0004,R004,S004,FMCG,2025-04-04,2025-04-05,2025-04-05,500,500,80,1,1,1,0.0,1,0,40000,0,April,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+5,PO-2025-0005,R005,S005,Personal Care,2025-04-05,2025-04-06,2025-04-08,150,140,350,0,0,0,0.0,3,2,52500,10,April,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+6,PO-2025-0006,R006,S006,Electronics,2025-04-06,2025-04-07,2025-04-07,80,80,3200,1,1,1,0.0,1,0,256000,0,April,Pune-Mumbai Express,Pune,Mumbai,149,1,Road
+7,PO-2025-0007,R007,S007,Apparel,2025-04-07,2025-04-08,2025-04-09,300,300,320,0,1,0,0.0,2,1,96000,0,April,Chennai-Hyderabad Corridor,Chennai,Hyderabad,626,1,Road
+8,PO-2025-0008,R008,S008,Home & Kitchen,2025-04-08,2025-04-09,2025-04-09,60,58,1800,1,0,0,3.3,1,0,108000,2,April,Ahmedabad-Mumbai Route,Ahmedabad,Mumbai,524,1,Road
+9,PO-2025-0009,R009,S009,FMCG,2025-04-09,2025-04-10,2025-04-10,400,400,95,1,1,1,0.0,1,0,38000,0,April,Delhi-Chandigarh Lane,Delhi,Chandigarh,246,1,Road
+10,PO-2025-0010,R010,S010,Personal Care,2025-04-10,2025-04-12,2025-04-11,120,120,420,1,1,1,0.0,2,-1,50400,0,April,Kolkata-Chennai Link,Kolkata,Chennai,1668,2,Rail
+11,PO-2025-0011,R001,S001,Electronics,2025-04-11,2025-04-13,2025-04-13,90,90,2800,1,1,1,0.0,2,0,252000,0,April,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+12,PO-2025-0012,R002,S002,Apparel,2025-04-12,2025-04-13,2025-04-14,250,250,480,0,1,0,0.0,2,1,120000,0,April,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+13,PO-2025-0013,R003,S003,Home & Kitchen,2025-04-13,2025-04-16,2025-04-16,45,45,1350,1,1,1,0.0,3,0,60750,0,April,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+14,PO-2025-0014,R004,S004,FMCG,2025-04-14,2025-04-15,2025-04-15,600,600,75,1,1,1,0.0,1,0,45000,0,April,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+15,PO-2025-0015,R005,S005,Personal Care,2025-04-15,2025-04-16,2025-04-17,160,155,380,0,0,0,0.0,2,1,60800,5,April,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+16,PO-2025-0016,R006,S006,Electronics,2025-04-16,2025-04-17,2025-04-17,70,70,3500,1,1,1,0.0,1,0,245000,0,April,Pune-Mumbai Express,Pune,Mumbai,149,1,Road
+17,PO-2025-0017,R007,S007,Apparel,2025-04-17,2025-04-18,2025-04-19,280,275,340,0,0,0,1.8,2,1,95200,5,April,Chennai-Hyderabad Corridor,Chennai,Hyderabad,626,1,Road
+18,PO-2025-0018,R008,S008,Home & Kitchen,2025-04-18,2025-04-19,2025-04-20,55,55,1600,0,1,0,0.0,2,1,88000,0,April,Ahmedabad-Mumbai Route,Ahmedabad,Mumbai,524,1,Road
+19,PO-2025-0019,R009,S009,FMCG,2025-04-19,2025-04-20,2025-04-20,450,450,88,1,1,1,0.0,1,0,39600,0,April,Delhi-Chandigarh Lane,Delhi,Chandigarh,246,1,Road
+20,PO-2025-0020,R010,S010,Personal Care,2025-04-20,2025-04-22,2025-04-22,110,110,440,1,1,1,0.0,2,0,48400,0,April,Kolkata-Chennai Link,Kolkata,Chennai,1668,2,Rail
+21,PO-2025-0021,R001,S001,Electronics,2025-05-01,2025-05-03,2025-05-03,110,110,2600,1,1,1,0.0,2,0,286000,0,May,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+22,PO-2025-0022,R002,S002,Apparel,2025-05-03,2025-05-04,2025-05-04,220,220,460,1,1,1,0.0,1,0,101200,0,May,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+23,PO-2025-0023,R003,S003,Home & Kitchen,2025-05-05,2025-05-08,2025-05-09,48,45,1250,0,0,0,6.3,4,1,60000,3,May,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+24,PO-2025-0024,R004,S004,FMCG,2025-05-07,2025-05-08,2025-05-08,550,550,82,1,1,1,0.0,1,0,45100,0,May,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+25,PO-2025-0025,R005,S005,Personal Care,2025-05-09,2025-05-10,2025-05-11,145,145,360,0,1,0,0.0,2,1,52200,0,May,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+26,PO-2025-0026,R006,S006,Electronics,2025-05-11,2025-05-12,2025-05-12,85,85,3100,1,1,1,0.0,1,0,263500,0,May,Pune-Mumbai Express,Pune,Mumbai,149,1,Road
+27,PO-2025-0027,R007,S007,Apparel,2025-05-13,2025-05-14,2025-05-14,310,310,330,1,1,1,0.0,1,0,102300,0,May,Chennai-Hyderabad Corridor,Chennai,Hyderabad,626,1,Road
+28,PO-2025-0028,R008,S008,Home & Kitchen,2025-05-15,2025-05-16,2025-05-17,62,60,1750,0,0,0,3.2,2,1,108500,2,May,Ahmedabad-Mumbai Route,Ahmedabad,Mumbai,524,1,Road
+29,PO-2025-0029,R009,S009,FMCG,2025-05-17,2025-05-18,2025-05-18,480,480,91,1,1,1,0.0,1,0,43680,0,May,Delhi-Chandigarh Lane,Delhi,Chandigarh,246,1,Road
+30,PO-2025-0030,R010,S010,Personal Care,2025-05-19,2025-05-21,2025-05-21,125,125,415,1,1,1,0.0,2,0,51875,0,May,Kolkata-Chennai Link,Kolkata,Chennai,1668,2,Rail
+31,PO-2025-0031,R001,S001,Electronics,2025-06-02,2025-06-04,2025-06-05,95,95,2700,0,1,0,0.0,3,1,256500,0,June,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+32,PO-2025-0032,R002,S002,Apparel,2025-06-04,2025-06-05,2025-06-07,230,220,470,0,0,0,4.3,3,2,108100,10,June,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+33,PO-2025-0033,R003,S003,Home & Kitchen,2025-06-06,2025-06-10,2025-06-12,40,40,1300,0,1,0,0.0,6,2,52000,0,June,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+34,PO-2025-0034,R004,S004,FMCG,2025-06-08,2025-06-09,2025-06-09,520,520,78,1,1,1,0.0,1,0,40560,0,June,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+35,PO-2025-0035,R005,S005,Personal Care,2025-06-10,2025-06-11,2025-06-13,135,120,370,0,0,0,0.0,3,2,49950,15,June,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+36,PO-2025-0036,R001,S001,Electronics,2025-07-01,2025-07-03,2025-07-02,105,105,2550,1,1,1,0.0,2,-1,267750,0,July,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+37,PO-2025-0037,R002,S002,Apparel,2025-07-03,2025-07-04,2025-07-04,240,240,455,1,1,1,0.0,1,0,109200,0,July,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+38,PO-2025-0038,R003,S003,Home & Kitchen,2025-07-05,2025-07-08,2025-07-08,52,52,1280,1,1,1,0.0,3,0,66560,0,July,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+39,PO-2025-0039,R004,S004,FMCG,2025-07-07,2025-07-08,2025-07-08,560,560,84,1,1,1,0.0,1,0,47040,0,July,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+40,PO-2025-0040,R005,S005,Personal Care,2025-07-09,2025-07-10,2025-07-10,165,165,355,1,1,1,0.0,1,0,58575,0,July,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+41,PO-2025-0041,R001,S001,Electronics,2025-08-02,2025-08-04,2025-08-04,112,112,2650,1,1,1,0.0,2,0,296800,0,August,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+42,PO-2025-0042,R002,S002,Apparel,2025-08-04,2025-08-05,2025-08-05,235,235,462,1,1,1,0.0,1,0,108570,0,August,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+43,PO-2025-0043,R003,S003,Home & Kitchen,2025-08-06,2025-08-09,2025-08-09,47,47,1310,1,1,1,0.0,3,0,61570,0,August,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+44,PO-2025-0044,R004,S004,FMCG,2025-08-08,2025-08-09,2025-08-10,540,535,86,0,0,0,0.9,2,1,46440,5,August,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+45,PO-2025-0045,R005,S005,Personal Care,2025-08-10,2025-08-11,2025-08-11,155,155,365,1,1,1,0.0,1,0,56575,0,August,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+46,PO-2025-0046,R001,S001,Electronics,2025-09-01,2025-09-03,2025-09-03,118,118,2580,1,1,1,0.0,2,0,304440,0,September,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+47,PO-2025-0047,R002,S002,Apparel,2025-09-03,2025-09-04,2025-09-04,245,245,468,1,1,1,0.0,1,0,114660,0,September,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+48,PO-2025-0048,R003,S003,Home & Kitchen,2025-09-05,2025-09-08,2025-09-08,53,53,1290,1,1,1,0.0,3,0,68370,0,September,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+49,PO-2025-0049,R004,S004,FMCG,2025-09-07,2025-09-08,2025-09-08,570,570,87,1,1,1,0.0,1,0,49590,0,September,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+50,PO-2025-0050,R005,S005,Personal Care,2025-09-09,2025-09-10,2025-09-10,170,170,358,1,1,1,0.0,1,0,60860,0,September,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+51,PO-2025-0051,R001,S001,Electronics,2025-10-01,2025-10-03,2025-10-04,98,98,2620,0,1,0,0.0,3,1,256760,0,October,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+52,PO-2025-0052,R002,S002,Apparel,2025-10-03,2025-10-04,2025-10-05,210,200,475,0,0,0,4.8,2,1,99750,10,October,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+53,PO-2025-0053,R003,S003,Home & Kitchen,2025-10-05,2025-10-08,2025-10-10,44,42,1320,0,0,0,4.5,5,2,58080,2,October,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+54,PO-2025-0054,R004,S004,FMCG,2025-10-07,2025-10-08,2025-10-08,510,510,79,1,1,1,0.0,1,0,40290,0,October,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+55,PO-2025-0055,R005,S005,Personal Care,2025-10-09,2025-10-10,2025-10-11,140,138,375,0,0,0,0.0,2,1,52500,2,October,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+56,PO-2025-0056,R001,S001,Electronics,2025-11-01,2025-11-03,2025-11-03,108,108,2560,1,1,1,0.0,2,0,276480,0,November,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+57,PO-2025-0057,R002,S002,Apparel,2025-11-03,2025-11-04,2025-11-04,228,228,465,1,1,1,0.0,1,0,106020,0,November,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+58,PO-2025-0058,R003,S003,Home & Kitchen,2025-11-05,2025-11-08,2025-11-08,51,51,1300,1,1,1,0.0,3,0,66300,0,November,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+59,PO-2025-0059,R004,S004,FMCG,2025-11-07,2025-11-08,2025-11-08,555,555,83,1,1,1,0.0,1,0,46065,0,November,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+60,PO-2025-0060,R005,S005,Personal Care,2025-11-09,2025-11-10,2025-11-10,158,158,368,1,1,1,0.0,1,0,58144,0,November,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+61,PO-2025-0061,R001,S001,Electronics,2025-12-01,2025-12-03,2025-12-03,130,130,2700,1,1,1,0.0,2,0,351000,0,December,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+62,PO-2025-0062,R002,S002,Apparel,2025-12-03,2025-12-04,2025-12-05,280,275,490,0,0,0,1.8,2,1,137200,5,December,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+63,PO-2025-0063,R003,S003,Home & Kitchen,2025-12-05,2025-12-08,2025-12-09,58,55,1380,0,0,0,5.2,4,1,80040,3,December,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+64,PO-2025-0064,R004,S004,FMCG,2025-12-07,2025-12-08,2025-12-08,620,620,81,1,1,1,0.0,1,0,50220,0,December,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+65,PO-2025-0065,R005,S005,Personal Care,2025-12-09,2025-12-10,2025-12-11,180,175,385,0,0,0,0.0,2,1,69300,5,December,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+66,PO-2026-0001,R001,S001,Electronics,2026-01-05,2026-01-07,2026-01-08,92,90,2480,0,0,0,2.2,3,1,228160,2,January,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+67,PO-2026-0002,R002,S002,Apparel,2026-01-07,2026-01-08,2026-01-09,195,185,445,0,0,0,5.1,2,1,86775,10,January,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+68,PO-2026-0003,R003,S003,Home & Kitchen,2026-01-09,2026-01-12,2026-01-14,38,36,1180,0,0,0,5.3,5,2,44840,2,January,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+69,PO-2026-0004,R004,S004,FMCG,2026-01-11,2026-01-12,2026-01-12,490,490,74,1,1,1,0.0,1,0,36260,0,January,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+70,PO-2026-0005,R005,S005,Personal Care,2026-01-13,2026-01-14,2026-01-16,128,120,345,0,0,0,0.0,3,2,44160,8,January,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+71,PO-2026-0006,R001,S001,Electronics,2026-02-02,2026-02-04,2026-02-04,88,88,2520,1,1,1,0.0,2,0,221760,0,February,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+72,PO-2026-0007,R002,S002,Apparel,2026-02-04,2026-02-05,2026-02-05,200,200,450,1,1,1,0.0,1,0,90000,0,February,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+73,PO-2026-0008,R003,S003,Home & Kitchen,2026-02-06,2026-02-09,2026-02-10,42,40,1220,0,0,0,4.8,4,1,51240,2,February,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+74,PO-2026-0009,R004,S004,FMCG,2026-02-08,2026-02-09,2026-02-09,500,500,76,1,1,1,0.0,1,0,38000,0,February,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+75,PO-2026-0010,R005,S005,Personal Care,2026-02-10,2026-02-11,2026-02-12,132,130,352,0,0,0,0.0,2,1,46464,2,February,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+76,PO-2026-0011,R001,S001,Electronics,2026-03-02,2026-03-04,2026-03-04,102,102,2540,1,1,1,0.0,2,0,259080,0,March,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+77,PO-2026-0012,R002,S002,Apparel,2026-03-04,2026-03-05,2026-03-05,215,215,458,1,1,1,0.0,1,0,98470,0,March,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+78,PO-2026-0013,R003,S003,Home & Kitchen,2026-03-06,2026-03-09,2026-03-09,46,46,1260,1,1,1,0.0,3,0,57960,0,March,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+79,PO-2026-0014,R004,S004,FMCG,2026-03-08,2026-03-09,2026-03-09,530,530,80,1,1,1,0.0,1,0,42400,0,March,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+80,PO-2026-0015,R005,S005,Personal Care,2026-03-10,2026-03-11,2026-03-11,148,148,362,1,1,1,0.0,1,0,53576,0,March,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+81,PO-2026-0016,R001,S001,Electronics,2026-04-02,2026-04-04,2026-04-04,96,96,2510,1,1,1,0.0,2,0,240960,0,April,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+82,PO-2026-0017,R002,S002,Apparel,2026-04-04,2026-04-05,2026-04-06,208,200,452,0,0,0,3.8,2,1,94016,8,April,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+83,PO-2026-0018,R003,S003,Home & Kitchen,2026-04-06,2026-04-09,2026-04-10,43,42,1240,0,0,0,2.3,4,1,53320,1,April,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+84,PO-2026-0019,R004,S004,FMCG,2026-04-08,2026-04-09,2026-04-09,515,515,78,1,1,1,0.0,1,0,40170,0,April,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+85,PO-2026-0020,R005,S005,Personal Care,2026-04-10,2026-04-11,2026-04-12,138,135,358,0,0,0,0.0,2,1,49404,3,April,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+86,PO-2026-0021,R001,S001,Electronics,2026-05-02,2026-05-04,2026-05-04,114,114,2590,1,1,1,0.0,2,0,295260,0,May,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+87,PO-2026-0022,R002,S002,Apparel,2026-05-04,2026-05-05,2026-05-05,226,226,462,1,1,1,0.0,1,0,104412,0,May,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+88,PO-2026-0023,R003,S003,Home & Kitchen,2026-05-06,2026-05-09,2026-05-09,49,49,1270,1,1,1,0.0,3,0,62230,0,May,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+89,PO-2026-0024,R004,S004,FMCG,2026-05-08,2026-05-09,2026-05-09,545,545,82,1,1,1,0.0,1,0,44690,0,May,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+90,PO-2026-0025,R005,S005,Personal Care,2026-05-10,2026-05-11,2026-05-11,152,152,364,1,1,1,0.0,1,0,55328,0,May,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+91,PO-2026-0026,R001,S001,Electronics,2026-06-02,2026-06-04,2026-06-04,120,120,2610,1,1,1,0.0,2,0,313200,0,June,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+92,PO-2026-0027,R002,S002,Apparel,2026-06-04,2026-06-05,2026-06-05,234,234,466,1,1,1,0.0,1,0,109044,0,June,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+93,PO-2026-0028,R003,S003,Home & Kitchen,2026-06-06,2026-06-09,2026-06-09,50,50,1275,1,1,1,0.0,3,0,63750,0,June,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+94,PO-2026-0029,R004,S004,FMCG,2026-06-08,2026-06-09,2026-06-09,558,558,83,1,1,1,0.0,1,0,46314,0,June,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+95,PO-2026-0030,R005,S005,Personal Care,2026-06-10,2026-06-11,2026-06-11,160,160,366,1,1,1,0.0,1,0,58560,0,June,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+96,PO-2026-0031,R001,S001,Electronics,2026-07-02,2026-07-04,2026-07-04,116,116,2600,1,1,1,0.0,2,0,301600,0,July,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+97,PO-2026-0032,R002,S002,Apparel,2026-07-04,2026-07-05,2026-07-05,230,230,463,1,1,1,0.0,1,0,106490,0,July,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+98,PO-2026-0033,R003,S003,Home & Kitchen,2026-07-06,2026-07-09,2026-07-09,48,48,1280,1,1,1,0.0,3,0,61440,0,July,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+99,PO-2026-0034,R004,S004,FMCG,2026-07-08,2026-07-09,2026-07-09,562,562,85,1,1,1,0.0,1,0,47770,0,July,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+100,PO-2026-0035,R005,S005,Personal Care,2026-07-10,2026-07-11,2026-07-11,162,162,360,1,1,1,0.0,1,0,58320,0,July,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+101,PO-2026-0036,R001,S001,Electronics,2026-08-02,2026-08-04,2026-08-04,122,122,2620,1,1,1,0.0,2,0,319640,0,August,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+102,PO-2026-0037,R002,S002,Apparel,2026-08-04,2026-08-05,2026-08-05,238,238,468,1,1,1,0.0,1,0,111384,0,August,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+103,PO-2026-0038,R003,S003,Home & Kitchen,2026-08-06,2026-08-09,2026-08-09,51,51,1285,1,1,1,0.0,3,0,65535,0,August,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+104,PO-2026-0039,R004,S004,FMCG,2026-08-08,2026-08-09,2026-08-09,565,565,86,1,1,1,0.0,1,0,48590,0,August,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+105,PO-2026-0040,R005,S005,Personal Care,2026-08-10,2026-08-11,2026-08-11,164,164,362,1,1,1,0.0,1,0,59368,0,August,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
+106,PO-2026-0041,R001,S001,Electronics,2026-09-02,2026-09-04,2026-09-04,124,124,2630,1,1,1,0.0,2,0,326120,0,September,Mumbai-Delhi Express,Mumbai,Delhi,1415,2,Road
+107,PO-2026-0042,R002,S002,Apparel,2026-09-04,2026-09-05,2026-09-05,242,242,470,1,1,1,0.0,1,0,113740,0,September,Bangalore-Chennai Corridor,Bangalore,Chennai,347,1,Road
+108,PO-2026-0043,R003,S003,Home & Kitchen,2026-09-06,2026-09-09,2026-09-09,52,52,1288,1,1,1,0.0,3,0,66976,0,September,Kolkata-Mumbai Link,Kolkata,Mumbai,1980,3,Rail
+109,PO-2026-0044,R004,S004,FMCG,2026-09-08,2026-09-09,2026-09-09,568,568,87,1,1,1,0.0,1,0,49416,0,September,Delhi-Jaipur Route,Delhi,Jaipur,281,1,Road
+110,PO-2026-0045,R005,S005,Personal Care,2026-09-10,2026-09-11,2026-09-11,166,166,364,1,1,1,0.0,1,0,60424,0,September,Hyderabad-Bangalore Lane,Hyderabad,Bangalore,570,1,Road
