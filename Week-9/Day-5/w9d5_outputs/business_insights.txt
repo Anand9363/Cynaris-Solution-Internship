@@ -1,0 +1,8 @@
+Dataset contains 112650 original records and 7 columns.
+Missing values found: 0.
+Duplicate records found: 0.
+Records after duplicate removal: 112650.
+Average order_item_id: 1.20
+Average price: 120.65
+Average freight_value: 19.99
+Most frequent category in order_id: 8272b63d03f5f79c56e9e4120aec44ef
